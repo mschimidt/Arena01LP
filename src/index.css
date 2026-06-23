@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", sans-serif;
+  
+  /* Brand Colors */
+  --color-arena-green: #B8E000;
+  --color-arena-dark: #080C14;
+  --color-arena-gray: #1E232E;
+  --color-arena-light: #F5F5F5;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-arena-dark)] text-[var(--color-arena-light)] font-sans antialiased selection:bg-arena-green selection:text-arena-dark;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-arena-gray/60 backdrop-blur-md border border-white/5;
+  }
+}
